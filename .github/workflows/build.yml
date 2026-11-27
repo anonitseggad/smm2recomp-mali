@@ -1,0 +1,9 @@
+steps:
+  - name: Baixar arquivos do repositório
+    uses: actions/checkout@v4
+
+  - name: Preparar prod.keys
+    run: |
+      mkdir -p ~/.switch
+      cp prod.keys ~/.switch/prod.keys
+      
