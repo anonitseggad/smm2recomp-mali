@@ -1,4 +1,7 @@
-name: no-proprietary-content
+name: Build Android APK
+on:
+  workflow_dispatch:
+  
 
 on:
   push:
